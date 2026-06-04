@@ -101,4 +101,21 @@ Para que a mágica da observabilidade funcione, você precisa colocar o código 
 6. Salve o arquivo. O Next.js fará o reload automático e as sessões já começarão a ser enviadas para a sua nuvem do Dynatrace!
 
 ---
+
+## 🤖 Simulação Automática de Tráfego (Puppeteer)
+
+Para não precisar clicar manualmente no site o tempo todo e gerar uma boa massa de dados para o Dynatrace, você pode rodar o simulador automático incluso no projeto.
+
+1. Instale o Puppeteer (ele vai baixar um navegador invisível):
+   ```bash
+   npm install puppeteer
+   ```
+2. Mantenha o seu site rodando em um terminal (`npm run dev`).
+3. Abra um **segundo terminal** na raiz do projeto e execute:
+   ```bash
+   node simulate-traffic.js
+   ```
+4. O script vai começar a navegar sozinho pelo site, clicar nos botões, simular a lentidão e gerar os erros de JavaScript de forma contínua e aleatória. Deixe rodando por algumas horas para popular o seu Dashboard!
+
+---
 *Desenvolvido focado em qualidade visual premium e monitoramento avançado de UX.*
