@@ -30,6 +30,7 @@ export default function RootLayout({
         {/* DYNATRACE SCRIPT PLACEHOLDER */}
         {/* Cole o snippet do seu script do Dynatrace RUM aqui para monitorar as interações de frontend */}
         {/* <script type="text/javascript" src="https://SEU_INQUILINO.dynatrace.com/jstag/..." async></script> */}
+        <script type="text/javascript" src="https://js-cdn.dynatrace.com/jstag/176fb25782e/bf84867vgb/ea8e5b0ce57b46f5_complete.js" crossOrigin="anonymous"></script>
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased min-h-screen flex flex-col`}
